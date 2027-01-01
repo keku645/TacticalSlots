@@ -5,7 +5,7 @@
   ],
   "Description": "Choose the knife slot weapon (machete, knife, ACB-90) and the grenade (M67, M18 smoke, M84 flashbang); the M136 AT4 among the engineer's launchers; the M82A3, with its accessories, among the recon's rifles. The machete's, the smoke's, the flashbang's, the M136's and the M82A3's game pieces ride bundles of references to the player's own game data; the M18's and the M84's hand meshes, the canister's collision, the smoke volume's box and shader and the M82A3's third person mesh ship inside the mod.",
   "URL": "https://github.com/keku645/TacticalSlots",
-  "Version": "0.0.3",
+  "Version": "0.0.4",
   "HasWebUI": false,
   "HasVeniceEXT": true,
   "Tags": [
